@@ -1,0 +1,337 @@
+/* * { */
+/* margin: auto; */
+/* padding: auto; */
+/* text-decoration: none; */
+/* } */
+
+
+/* .header {
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.logo img {
+    width: 100px;
+}
+
+
+.navbar {
+    font-size: 18px;
+    padding-top: 8px;
+    text-align: center;
+}
+
+.navbar a {
+    margin-left: 30px;
+    color: black;
+}
+
+.btn {
+    font-size: 18px;
+    padding-top: 8px;
+    text-align: center;
+}
+
+.btn a {
+    margin-left: 30px;
+    color: black;
+}
+
+
+
+.hero {
+    padding-top: 100px;
+    display: flex;
+}
+
+.hero a {
+    padding: 20px;
+    font-size: 16px;
+    color: #757575;
+    font-family: bold;
+    font-weight: 600;
+}
+
+.grow {
+    padding-top: 20px;
+    padding: 20px;
+    font-size: 58px;
+}
+
+.grow a {
+    color: black;
+    font-weight: 500;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.reso {
+    padding-top: 10px;
+    padding: 20px;
+    font-size: 20px;
+}
+
+.reso a {
+    font-family: bold;
+    font-weight: 500;
+    color: #757575;
+
+}
+
+.button {
+    padding-top: 20px;
+    padding: 20px;
+    display: flex;
+
+}
+
+.button a {
+    background-color: black;
+    color: white;
+    font-weight: 500;
+    padding: 18px;
+    font-size: 14px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    width: 120px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.buttons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.now {
+    background: black;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.link {
+    color: black;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+
+}
+
+.hero-images {
+    position: relative;
+    width: 400px;
+    height: 500px;
+}
+
+.img {
+    position: absolute;
+    width: 250px;
+    border-radius: 5px;
+}
+
+/* Overlapping effect */
+/* .img1 {
+    right: 0;
+    top: 0;
+    z-index: 1;
+}
+
+.img2 {
+    right: 60px;
+    top: 80px;
+    z-index: 2;
+}
+
+.img3 {
+    right: 120px;
+    top: 160px;
+    z-index: 3;
+}  */
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+/* HEADER */
+.header {
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo img {
+    width: 100px;
+}
+
+.navbar {
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.navbar a {
+    color: black;
+}
+
+.btn {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.btn a {
+    color: black;
+}
+
+/* HERO MAIN FIX */
+.Hero {
+    padding-top: 80px;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+/* LEFT TEXT SIDE */
+.hero-left {
+    flex: 1;
+    min-width: 300px;
+}
+
+.hero-left .tag {
+    font-size: 14px;
+    color: #757575;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.hero-left .grow {
+    font-size: 40px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.hero-left .reso {
+    font-size: 20px;
+    color: #757575;
+    margin-bottom: 30px;
+}
+
+/* BUTTONS */
+.buttons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.now {
+    background: black;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.link {
+    color: black;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+/* RIGHT IMAGES */
+.hero-images {
+    flex: 1;
+    position: relative;
+    min-width: 300px;
+    height: 500px;
+}
+
+.img {
+    position: absolute;
+    width: 220px;
+    border-radius: 5px;
+}
+
+/* Overlap */
+.img1 {
+    right: 0;
+    top: 0;
+}
+
+.img2 {
+    right: 60px;
+    top: 80px;
+}
+
+.img3 {
+    right: 120px;
+    top: 160px;
+}
+
+/* ✅ RESPONSIVE */
+@media (max-width: 992px) {
+    .hero-left .grow {
+        font-size: 40px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-images {
+        height: 400px;
+        margin-top: 40px;
+    }
+
+    .img {
+        width: 180px;
+    }
+
+    .img1 {
+        right: 50%;
+        transform: translateX(50%);
+    }
+
+    .img2 {
+        right: 50%;
+        top: 60px;
+        transform: translateX(30%);
+    }
+
+    .img3 {
+        right: 50%;
+        top: 120px;
+        transform: translateX(10%);
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .btn {
+        justify-content: center;
+        margin-top: 10px;
+    }
+}
